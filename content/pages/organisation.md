@@ -12,7 +12,7 @@ title: Organisation
 - **Secretary:** Robert Atkey (University of Strathclyde)
 - **Publicity chair**: Janis Bailitis (Heriot-Watt University)
 - Adam Barwell (University of St Andrews)
-- Ornela Dardha (University of Glasgow)
+- Simon Fowler (University of Glasgow)
 - Swaraj Dash (Heriot-Watt University)
 - Paul Keir (University of the West of Scotland)
 - Matthew Alan Le Brun (University of Glasgow)
@@ -24,9 +24,9 @@ title: Organisation
 
 ## SPLV Representatives
 
-- **SPLV 2025 organiser:** Sam Lindley (The University of Edinburgh)
 - **SPLV 2026 organiser:** Simon Fowler (University of Glasgow)
-- **SPLV Steering Committee Chair:** Jeremy Singer (University of Glasgow)
+- **SPLV 2027 organiser:** Swaraj Dash (Heriot-Watt University)
+- **SPLV Steering Committee Chair:** Rob Stewart (Heriot-Watt University)
 
 ## Member Institutions
 
